@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Личные финансы">
+  <rect width="64" height="64" rx="16" fill="#2563eb" />
+  <path d="M14 25h30a6 6 0 0 1 6 6v10a6 6 0 0 1-6 6H14a4 4 0 0 1-4-4V29a4 4 0 0 1 4-4Z" fill="#ffffff" opacity="0.94" />
+  <circle cx="44" cy="36" r="3" fill="#2563eb" />
+  <path d="M20 21l12-7 12 7" fill="none" stroke="#bfdbfe" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

@@ -1,0 +1,46 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  max-width: 560px;
+  margin: 60px auto;
+  padding: 32px 24px;
+  text-align: center;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.code {
+  margin: 0;
+  color: var(--accent);
+  font-size: 4rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.page h1 {
+  margin: 0;
+  font-size: 1.6rem;
+}
+
+.message {
+  margin: 0;
+  color: var(--text-muted);
+}
+
+.link {
+  margin-top: 8px;
+  padding: 10px 16px;
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+  background: var(--accent);
+  border-radius: var(--radius-sm);
+}
+
+.link:hover {
+  background: var(--accent-hover);
+}
