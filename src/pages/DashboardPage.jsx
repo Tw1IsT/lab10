@@ -11,6 +11,12 @@ import { calculateTotals, sortByDateDesc } from '../utils/calculations'
 import { validateAmountRange } from '../utils/validators'
 import styles from './DashboardPage.module.css'
 
+const todayLabel = new Date().toLocaleDateString('ru-RU', {
+  weekday: 'long',
+  day: 'numeric',
+  month: 'long',
+})
+
 export default function DashboardPage() {
   const { transactions } = useFinance()
   const location = useLocation()
@@ -128,6 +134,7 @@ export default function DashboardPage() {
         <div>
           <h1>Обзор финансов</h1>
           <p className={styles.subtitle}>Доходы и расходы в одном месте</p>
+          <p className={styles.today}>Сегодня, {todayLabel}</p>
         </div>
 
         <Link to="/add" className={styles.addButton}>

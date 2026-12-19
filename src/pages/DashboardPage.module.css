@@ -23,6 +23,14 @@
   font-size: 0.95rem;
 }
 
+.today {
+  margin: 6px 0 0;
+  color: var(--accent);
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
 .addButton {
   padding: 10px 16px;
   color: #fff;
