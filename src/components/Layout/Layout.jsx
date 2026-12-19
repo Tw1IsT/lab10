@@ -8,6 +8,11 @@ import styles from './Layout.module.css'
 const navClassName = ({ isActive }) =>
   isActive ? `${styles.navLink} ${styles.active}` : styles.navLink
 
+const periodLabel = new Date().toLocaleDateString('ru-RU', {
+  month: 'long',
+  year: 'numeric',
+})
+
 export default function Layout() {
   const { transactions, resetTransactions } = useFinance()
   const totals = useMemo(() => calculateTotals(transactions), [transactions])
@@ -52,6 +57,7 @@ export default function Layout() {
 
       <aside className={styles.sidebar} aria-label="Краткая сводка">
         <h2>Общая сводка</h2>
+        <p className={styles.period}>{periodLabel}</p>
 
         <dl className={styles.summaryList}>
           <div>
@@ -64,7 +70,9 @@ export default function Layout() {
           </div>
           <div className={styles.totalRow}>
             <dt>Баланс</dt>
-            <dd>{formatCurrency(totals.balance)}</dd>
+            <dd className={totals.balance >= 0 ? styles.income : styles.expense}>
+              {formatCurrency(totals.balance)}
+            </dd>
           </div>
         </dl>
 
